@@ -1,0 +1,6 @@
+{
+  "name": "Boston Energy Watch",
+  "description": "Investigative civic GIS tracker mapping Boston ZIP-code third-party electric supplier enrollments and projected 10-year neighborhood financial losses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

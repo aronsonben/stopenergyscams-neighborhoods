@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-paper: #FBF9F5;
+  --color-paper-muted: #F3EFE6;
+  --color-ink: #1C1917;
+  --color-ink-muted: #57534E;
+  --color-hairline: #E2DDD3;
+  --color-civic: #1E3A8A;
+  --color-crimson: #991B1B;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #FBF9F5;
+    color: #1C1917;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Editorial Leaflet overrides matching archival paper canvas */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background-color: #F3EFE6;
+}
+
+.leaflet-tooltip.editorial-map-tooltip {
+  background-color: #FFFFFF;
+  border: 1px solid #D6CEBE;
+  border-radius: 6px;
+  box-shadow: 0 8px 20px -6px rgba(28, 25, 23, 0.14);
+  color: #1C1917;
+  padding: 10px 12px;
+  font-family: var(--font-sans);
+}
+
+.leaflet-tooltip.editorial-map-tooltip::before {
+  display: none;
+}
+
+.leaflet-control-zoom {
+  border: 1px solid #D6CEBE !important;
+  box-shadow: 0 2px 6px rgba(28, 25, 23, 0.08) !important;
+  border-radius: 6px !important;
+  overflow: hidden;
+}
+
+.leaflet-control-zoom a {
+  background-color: #FFFFFF !important;
+  color: #1C1917 !important;
+  border-bottom-color: #E2DDD3 !important;
+  width: 32px !important;
+  height: 32px !important;
+  line-height: 30px !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background-color: #F3EFE6 !important;
+}
+
+.leaflet-control-attribution {
+  background-color: rgba(251, 249, 245, 0.88) !important;
+  color: #57534E !important;
+  font-size: 11px !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
